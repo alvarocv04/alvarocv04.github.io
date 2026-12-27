@@ -188,9 +188,10 @@ summary:focus-visible {
 }
 
 .theme-btn {
+  width: 30px;
   height: 30px;
-  min-width: 58px;
-  padding: 0 0.65rem;
+  min-width: 30px;
+  padding: 0;
   border-radius: 7px;
   background-color: var(--surface-2);
   color: var(--text-muted);
@@ -198,6 +199,25 @@ summary:focus-visible {
 
 .theme-btn:hover {
   color: var(--text);
+}
+
+.theme-icon {
+  width: 15px;
+  height: 15px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.85;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  display: block;
+}
+
+[data-theme="dark"] .icon-moon {
+  display: none;
+}
+
+[data-theme="light"] .icon-sun {
+  display: none;
 }
 
 /* Split Shell */

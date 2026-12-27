@@ -8,8 +8,6 @@
     en: {
       "meta.title": "Álvaro Castro Valverde — Data Engineering, Statistics & Formal Verification",
       "skip": "Skip to content",
-      "theme.toLight": "Light",
-      "theme.toDark": "Dark",
       "hero.bio": "Final-year Statistics and Computer Engineering student at the University of Salamanca. Data engineering intern at PROSOL, AWS Student Builder Group leader, and independent Lean 4 contributor.",
       "hero.cvPrimary": "Download CV",
       "hero.cvAlt": "Spanish CV",
@@ -79,8 +77,6 @@
     es: {
       "meta.title": "Álvaro Castro Valverde — Ingeniería de Datos, Estadística y Verificación Formal",
       "skip": "Saltar al contenido",
-      "theme.toLight": "Claro",
-      "theme.toDark": "Oscuro",
       "hero.bio": "Estudiante de último curso de Estadística e Ingeniería Informática en la Universidad de Salamanca. En prácticas de ingeniería de datos en PROSOL, líder del AWS Student Builder Group y colaborador independiente en Lean 4.",
       "hero.cvPrimary": "Descargar CV",
       "hero.cvAlt": "CV en inglés",
@@ -203,15 +199,13 @@
 
   function updateThemeLabels() {
     var theme = root.getAttribute("data-theme") === "light" ? "light" : "dark";
-    var dict = TRANSLATIONS[currentLang];
-    var text = theme === "dark" ? dict["theme.toLight"] : dict["theme.toDark"];
     var aria = currentLang === "es"
       ? (theme === "dark" ? "Cambiar a tema claro" : "Cambiar a tema oscuro")
       : (theme === "dark" ? "Switch to light theme" : "Switch to dark theme");
 
     for (var i = 0; i < themeButtons.length; i++) {
-      themeButtons[i].textContent = text;
       themeButtons[i].setAttribute("aria-label", aria);
+      themeButtons[i].setAttribute("title", aria);
     }
   }
 
