@@ -16,7 +16,7 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <script>
     (function () {
       try {
@@ -37,7 +37,7 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="#top">alvarocastro.me</a>
+      <a class="brand" href="#top">Álvaro Castro</a>
 
       <div class="nav-wrap">
         <nav class="site-nav" aria-label="Primary">
@@ -48,11 +48,11 @@
         </nav>
 
         <div class="controls">
-          <button type="button" class="ctrl-btn" id="lang-en" aria-pressed="true" aria-label="Switch language to English">EN</button>
-          <span class="ctrl-sep" aria-hidden="true">/</span>
-          <button type="button" class="ctrl-btn" id="lang-es" aria-pressed="false" aria-label="Cambiar idioma a español">ES</button>
-          <span class="ctrl-sep" aria-hidden="true">·</span>
-          <button type="button" class="ctrl-btn" id="theme-toggle" aria-label="Toggle color theme" data-i18n="theme.toLight">Light</button>
+          <div class="lang-group" role="group" aria-label="Language">
+            <button type="button" class="ctrl-btn" id="lang-en" aria-pressed="true" aria-label="Switch language to English">EN</button>
+            <button type="button" class="ctrl-btn" id="lang-es" aria-pressed="false" aria-label="Cambiar idioma a español">ES</button>
+          </div>
+          <button type="button" class="ctrl-btn theme-btn" id="theme-toggle" aria-label="Toggle color theme" data-i18n="theme.toLight">Light</button>
         </div>
       </div>
     </div>
@@ -60,84 +60,95 @@
 
   <main id="main" class="container">
     <section id="top" class="hero">
-      <p class="hero-kicker" data-i18n="hero.kicker">Salamanca, Spain</p>
       <h1 class="hero-title">Álvaro Castro Valverde</h1>
-      <p class="hero-subtitle" data-i18n="hero.subtitle">Data Engineering &amp; Analytics · Statistics &amp; Computer Engineering · Formal Verification</p>
-      <p class="hero-bio" data-i18n="hero.bio">Final-year Double Degree student at the University of Salamanca working on industrial IT/OT data architecture at PROSOL, leading the local AWS Student Builder Group, and formalizing Erdős problem proofs in Lean 4.</p>
-      <div class="hero-links">
-        <a href="https://github.com/alvarocv04" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-        <a href="https://www.linkedin.com/in/alvaro-castro-valverde-481a26287" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-        <a href="mailto:alvarocastrovalverde@gmail.com">Email</a>
-        <a href="/cv/Alvaro_Castro_Valverde_CV_EN.pdf" target="_blank" rel="noopener noreferrer" data-i18n="hero.cvEn">CV (EN) ↓</a>
-        <a href="/cv/Alvaro_Castro_Valverde_CV_ES.pdf" target="_blank" rel="noopener noreferrer" data-i18n="hero.cvEs">CV (ES) ↓</a>
+      <p class="hero-subtitle" data-i18n="hero.subtitle">Data engineering, statistics, and formal verification in Lean 4.</p>
+      <p class="hero-bio" data-i18n="hero.bio">Final-year Double Degree student in Statistics and Computer Engineering at the University of Salamanca. Currently building industrial IT/OT data architecture at PROSOL, leading the local AWS Student Builder Group, and formalizing Erdős problem proofs in Lean 4.</p>
+      <div class="hero-actions">
+        <button type="button" class="action-btn" id="copy-email" data-email="alvarocastrovalverde@gmail.com" data-i18n="hero.copyEmail">Copy email</button>
+        <a class="action-link" href="/cv/Alvaro_Castro_Valverde_CV_EN.pdf" target="_blank" rel="noopener noreferrer" data-i18n="hero.cvEn">CV (EN)</a>
+        <a class="action-link" href="/cv/Alvaro_Castro_Valverde_CV_ES.pdf" target="_blank" rel="noopener noreferrer" data-i18n="hero.cvEs">CV (ES)</a>
+        <a class="action-link action-link--quiet" href="https://github.com/alvarocv04" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a class="action-link action-link--quiet" href="https://www.linkedin.com/in/alvaro-castro-valverde-481a26287" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
       </div>
     </section>
 
-    <!-- 01 / RESEARCH -->
+    <!-- Erdős Research -->
     <section id="research" class="section" aria-labelledby="heading-research">
-      <h2 id="heading-research" class="section-index" data-i18n="sec.research">01 / Research</h2>
+      <h2 id="heading-research" class="section-heading" data-i18n="sec.research">Erdős problems</h2>
       <div class="section-content">
-        <p class="section-intro" data-i18n="research.intro">Independent formal verification and computational research on open Erdős problems using Lean 4 (Mathlib), C++/GMP, and Python, reviewed on erdosproblemaday.com.</p>
+        <p class="section-intro" data-i18n="research.intro">Independent formal verification and computational work on open Erdős problems using Lean 4 (Mathlib), C++/GMP, and Python. Submissions are independently reviewed on erdosproblemaday.com.</p>
 
-        <article class="entry">
-          <div class="entry-head">
-            <h3 class="entry-title" data-i18n="e872.title">Erdős Problem #872 — Part (i)</h3>
-            <div class="entry-meta">
-              <span class="status status--verified">VERIFIED</span>
-              <span>4,569 LOC · Lean 4</span>
+        <div class="research-list">
+          <article class="research-card">
+            <div class="research-head">
+              <h3 class="research-title" data-i18n="e872.title">Erdős Problem #872 — Part (i)</h3>
+              <div class="research-meta">
+                <span class="status-badge status-badge--verified">VERIFIED</span>
+                <span>4,569 lines · Lean 4</span>
+              </div>
             </div>
-          </div>
-          <p class="entry-body" data-i18n="e872.desc">Unconditional, zero-sorry Lean 4 disproof via an elementary multi-scale rough-fiber proof. Independently rebuilt and marked VERIFIED against DeepMind's Formal Conjectures.</p>
-          <div class="entry-links">
-            <a href="https://github.com/alvarocv04/erdos-872" target="_blank" rel="noopener noreferrer" data-i18n="link.githubRepo">GitHub repository ↗</a>
-            <a href="https://erdosproblemaday.com/submission/nuzr38" target="_blank" rel="noopener noreferrer" data-i18n="link.review">Review on erdosproblemaday.com ↗</a>
-          </div>
-        </article>
+            <p class="research-summary" data-i18n="e872.desc">Unconditional, zero-sorry Lean 4 disproof via an elementary multi-scale rough-fiber proof. Independently rebuilt and marked VERIFIED against DeepMind's Formal Conjectures.</p>
+            <details class="proof-notes">
+              <summary data-i18n="notes.label">Technical notes</summary>
+              <p data-i18n="e872.notes">Establishes L(n) = o(n) through an elementary multi-scale rough-fiber decomposition without external axioms or sorry placeholders. The Lean 4 repository compiles cleanly against Mathlib and matches the Formal Conjectures specification independently rebuilt during review.</p>
+            </details>
+            <div class="research-links">
+              <a href="https://github.com/alvarocv04/erdos-872" target="_blank" rel="noopener noreferrer" data-i18n="link.githubRepo">GitHub repository ↗</a>
+              <a href="https://erdosproblemaday.com/submission/nuzr38" target="_blank" rel="noopener noreferrer" data-i18n="link.review">Review on erdosproblemaday.com ↗</a>
+            </div>
+          </article>
 
-        <article class="entry">
-          <div class="entry-head">
-            <h3 class="entry-title" data-i18n="e197.title">Erdős Problem #197</h3>
-            <div class="entry-meta">
-              <span class="status status--partial">PARTIAL</span>
-              <span>1,539 LOC · Lean 4</span>
+          <article class="research-card">
+            <div class="research-head">
+              <h3 class="research-title" data-i18n="e197.title">Erdős Problem #197</h3>
+              <div class="research-meta">
+                <span class="status-badge status-badge--partial">PARTIAL</span>
+                <span>1,539 lines · Lean 4</span>
+              </div>
             </div>
-          </div>
-          <p class="entry-body" data-i18n="e197.desc">Proved and formalized original structural obstructions ruling out ratio &gt; 4 geometric and super-exponential, Beatty, and Thue–Morse partitions. Published as PARTIAL.</p>
-          <div class="entry-links">
-            <a href="https://github.com/alvarocv04/erdos-197" target="_blank" rel="noopener noreferrer" data-i18n="link.githubRepo">GitHub repository ↗</a>
-            <a href="https://erdosproblemaday.com/submission/93mu8h" target="_blank" rel="noopener noreferrer" data-i18n="link.review">Review on erdosproblemaday.com ↗</a>
-          </div>
-        </article>
+            <p class="research-summary" data-i18n="e197.desc">Proved and formalized original structural obstructions ruling out ratio &gt; 4 geometric and super-exponential, Beatty, and Thue–Morse partitions for 3-permutable sets.</p>
+            <details class="proof-notes">
+              <summary data-i18n="notes.label">Technical notes</summary>
+              <p data-i18n="e197.notes">Formalizes structural obstructions in Lean 4 covering multiple candidate partition families (geometric/super-exponential sequences with growth ratio &gt; 4, Beatty sequences, and Thue–Morse partitions), alongside formalized DEGS (1977) background results. Published as PARTIAL.</p>
+            </details>
+            <div class="research-links">
+              <a href="https://github.com/alvarocv04/erdos-197" target="_blank" rel="noopener noreferrer" data-i18n="link.githubRepo">GitHub repository ↗</a>
+              <a href="https://erdosproblemaday.com/submission/93mu8h" target="_blank" rel="noopener noreferrer" data-i18n="link.review">Review on erdosproblemaday.com ↗</a>
+            </div>
+          </article>
 
-        <article class="entry">
-          <div class="entry-head">
-            <h3 class="entry-title" data-i18n="e1093.title">Erdős Problem #1093</h3>
-            <div class="entry-meta">
-              <span class="status status--partial">PARTIAL</span>
-              <span>k ≤ 200 · C++/GMP + Lean 4</span>
+          <article class="research-card">
+            <div class="research-head">
+              <h3 class="research-title" data-i18n="e1093.title">Erdős Problem #1093</h3>
+              <div class="research-meta">
+                <span class="status-badge status-badge--partial">PARTIAL</span>
+                <span>k ≤ 200 · C++/GMP + Lean 4</span>
+              </div>
             </div>
-          </div>
-          <p class="entry-body" data-i18n="e1093.desc">Multi-threaded C++/GMP exhaustive deficiency classification up to k ≤ 200 paired with Lean 4 verification and heuristic analysis. Published as PARTIAL.</p>
-          <div class="entry-links">
-            <a href="https://github.com/alvarocv04/erdos-1093" target="_blank" rel="noopener noreferrer" data-i18n="link.githubRepo">GitHub repository ↗</a>
-            <a href="https://erdosproblemaday.com/submission/ca2etj" target="_blank" rel="noopener noreferrer" data-i18n="link.review">Review on erdosproblemaday.com ↗</a>
-          </div>
-        </article>
+            <p class="research-summary" data-i18n="e1093.desc">Exhaustive deficiency classification up to k ≤ 200 built with multi-threaded C++/GMP, paired with Lean 4 formal verification and heuristic analysis.</p>
+            <details class="proof-notes">
+              <summary data-i18n="notes.label">Technical notes</summary>
+              <p data-i18n="e1093.notes">Combines high-precision arbitrary-integer computation (C++ and GMP) across multiple threads to classify deficiency cases exhaustively up to k ≤ 200, Lean 4 verification scripts checking core properties, and Python heuristic analysis. Published as PARTIAL.</p>
+            </details>
+            <div class="research-links">
+              <a href="https://github.com/alvarocv04/erdos-1093" target="_blank" rel="noopener noreferrer" data-i18n="link.githubRepo">GitHub repository ↗</a>
+              <a href="https://erdosproblemaday.com/submission/ca2etj" target="_blank" rel="noopener noreferrer" data-i18n="link.review">Review on erdosproblemaday.com ↗</a>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
-    <!-- 02 / EXPERIENCE & LEADERSHIP -->
+    <!-- Experience -->
     <section id="experience" class="section" aria-labelledby="heading-experience">
-      <h2 id="heading-experience" class="section-index" data-i18n="sec.experience">02 / Experience</h2>
+      <h2 id="heading-experience" class="section-heading" data-i18n="sec.experience">Experience</h2>
       <div class="section-content">
         <article class="entry">
           <div class="entry-head">
             <h3 class="entry-title">PROSOL</h3>
-            <div class="entry-meta">
-              <span data-i18n="prosol.dates">Sept. 2026 – Present</span>
-            </div>
+            <span class="entry-date" data-i18n="prosol.dates">Sept. 2026 – Present</span>
           </div>
-          <p class="entry-sub" data-i18n="prosol.role">Data Engineering &amp; Analytics Intern · Venta de Baños, Palencia, Spain</p>
+          <p class="entry-role" data-i18n="prosol.role">Data Engineering &amp; Analytics Intern · Venta de Baños, Palencia, Spain</p>
           <ul class="entry-list">
             <li data-i18n="prosol.b1">Architected an end-to-end Medallion architecture in Microsoft Fabric (Lakehouse), building multi-source ingestion pipelines and Dataflow Gen2 flows to normalize and join coffee production datasets (roasting, grinding, functionality testing) via Python Notebooks into a unified full-traceability data product.</li>
             <li data-i18n="prosol.b2">Improved shop-floor data quality with a Power Apps application connected to a master SQL database for real-time order-number validation and auto-fill — eliminating manual re-entry errors — streaming validated records via Dataverse into Fabric for functionality predictive modeling.</li>
@@ -149,101 +160,89 @@
         <article class="entry">
           <div class="entry-head">
             <h3 class="entry-title">AWS Student Builder Group (USAL)</h3>
-            <div class="entry-meta">
-              <span data-i18n="aws.dates">Sept. 2026 – Present</span>
-            </div>
+            <span class="entry-date" data-i18n="aws.dates">Sept. 2026 – Present</span>
           </div>
-          <p class="entry-sub" data-i18n="aws.role">Leader &amp; Founder · University of Salamanca (Science Campus)</p>
+          <p class="entry-role" data-i18n="aws.role">Leader &amp; Founder · University of Salamanca (Science Campus)</p>
           <p class="entry-body" data-i18n="aws.desc">Founded and lead the student Core Team, organizing cloud architecture workshops and technical meetups (inaugural session hosted in Nov. 2026) while managing AWS cloud credits and certification vouchers for students.</p>
         </article>
       </div>
     </section>
 
-    <!-- 03 / SELECTED PROJECTS -->
+    <!-- Projects -->
     <section id="projects" class="section" aria-labelledby="heading-projects">
-      <h2 id="heading-projects" class="section-index" data-i18n="sec.projects">03 / Projects</h2>
+      <h2 id="heading-projects" class="section-heading" data-i18n="sec.projects">Projects</h2>
       <div class="section-content">
         <article class="entry">
           <div class="entry-head">
             <h3 class="entry-title">Youth Goals Research Centre (#YGRC)</h3>
-            <div class="entry-meta">
-              <span data-i18n="ygrc.dates">Apr. 2025</span>
-            </div>
+            <span class="entry-date" data-i18n="ygrc.dates">Apr. 2025</span>
           </div>
-          <p class="entry-sub" data-i18n="ygrc.sub">Research Co-Author · ISBN 978-84-09-71920-4</p>
+          <p class="entry-role" data-i18n="ygrc.sub">Research Co-Author · ISBN 978-84-09-71920-4</p>
           <p class="entry-body" data-i18n="ygrc.desc">Co-authored a book chapter on youth mental health. Conducted multivariate statistical analysis on 1,505 participants in SPSS (factor analysis and clustering) to support EU policy recommendations.</p>
         </article>
 
         <article class="entry">
           <div class="entry-head">
             <h3 class="entry-title" data-i18n="philo.title">Concurrent Process Manager (Dining Philosophers)</h3>
-            <div class="entry-meta">
-              <span>C / C++</span>
-            </div>
+            <span class="entry-mono">C / C++</span>
           </div>
-          <p class="entry-sub" data-i18n="philo.sub">Operating Systems · C/Linux &amp; C++/Windows</p>
+          <p class="entry-role" data-i18n="philo.sub">Operating Systems · C/Linux &amp; C++/Windows</p>
           <p class="entry-body" data-i18n="philo.desc">Solved resource-allocation concurrency using C/Linux and C++/Windows system calls, implementing mutexes and semaphores to prevent deadlocks and starvation while optimizing shared memory and CPU scheduling.</p>
         </article>
 
         <article class="entry">
           <div class="entry-head">
             <h3 class="entry-title" data-i18n="catpca.title">Multivariate Analysis &amp; Dimensionality Reduction (CATPCA)</h3>
-            <div class="entry-meta">
-              <span data-i18n="catpca.meta">Statistics</span>
-            </div>
+            <span class="entry-mono" data-i18n="catpca.meta">Statistics</span>
           </div>
-          <p class="entry-sub" data-i18n="catpca.sub">Statistical Modeling</p>
+          <p class="entry-role" data-i18n="catpca.sub">Statistical Modeling</p>
           <p class="entry-body" data-i18n="catpca.desc">Applied CATPCA to transform nominal variables into optimal scales and interpret eigenvalues and component loadings for downstream predictive modeling.</p>
         </article>
       </div>
     </section>
 
-    <!-- 04 / EDUCATION & CERTIFICATIONS -->
+    <!-- Education -->
     <section id="education" class="section" aria-labelledby="heading-education">
-      <h2 id="heading-education" class="section-index" data-i18n="sec.education">04 / Education</h2>
+      <h2 id="heading-education" class="section-heading" data-i18n="sec.education">Education</h2>
       <div class="section-content">
         <article class="entry">
           <div class="entry-head">
             <h3 class="entry-title" data-i18n="usal.name">University of Salamanca (USAL)</h3>
-            <div class="entry-meta">
-              <span data-i18n="usal.dates">Expected June 2027</span>
-            </div>
+            <span class="entry-date" data-i18n="usal.dates">Expected June 2027</span>
           </div>
-          <p class="entry-sub" data-i18n="usal.degree">Double Degree in Statistics and Computer Engineering</p>
+          <p class="entry-role" data-i18n="usal.degree">Double Degree in Statistics and Computer Engineering</p>
           <ul class="entry-list">
-            <li data-i18n="usal.gpa">GPA &amp; Ranking: 7.96 / 10 (Top 4 in Double Degree cohort; Top 10% in Computer Engineering; 288/360 ECTS completed).</li>
+            <li data-i18n="usal.gpa">GPA &amp; ranking: 7.96 / 10 (Top 4 in Double Degree cohort; Top 10% in Computer Engineering; 288/360 ECTS completed).</li>
             <li data-i18n="usal.tfg">Undergraduate Thesis (TFG): Industrial IT/OT Data Architecture &amp; Analytics (in collaboration with PROSOL, Oct. 2026).</li>
-            <li data-i18n="usal.honors">Honors &amp; Top Coursework: Statistical Data Mining (10/10), Physical Foundations (10/10, Honors), Linear Algebra &amp; Geometry (9.7/10, Honors), Human-Computer Interaction (9.1/10, Honors), Stochastic Processes (9.1/10), Calculus (9.1/10), Data Structures &amp; Algorithms (9.0/10), Statistical Quality Control (9.0/10), Nonparametric Statistics (9.0/10).</li>
+            <li data-i18n="usal.honors">Honors &amp; top coursework: Statistical Data Mining (10/10), Physical Foundations (10/10, Honors), Linear Algebra &amp; Geometry (9.7/10, Honors), Human-Computer Interaction (9.1/10, Honors), Stochastic Processes (9.1/10), Calculus (9.1/10), Data Structures &amp; Algorithms (9.0/10), Statistical Quality Control (9.0/10), Nonparametric Statistics (9.0/10).</li>
           </ul>
         </article>
 
         <article class="entry">
           <div class="entry-head">
             <h3 class="entry-title">Deusto Formación</h3>
-            <div class="entry-meta">
-              <span data-i18n="deusto.dates">May 2024 – Aug. 2025</span>
-            </div>
+            <span class="entry-date" data-i18n="deusto.dates">May 2024 – Aug. 2025</span>
           </div>
-          <p class="entry-sub" data-i18n="deusto.degree">Specialization Course in Programming with Python</p>
+          <p class="entry-role" data-i18n="deusto.degree">Specialization Course in Programming with Python</p>
         </article>
 
-        <h3 class="sub-label" data-i18n="cert.heading">Certifications</h3>
+        <h3 class="sub-heading" data-i18n="cert.heading">Certifications</h3>
         <ul class="compact-list">
           <li>
             <span>SQL Certification — aprendesql.dev</span>
-            <span class="mono-right" data-i18n="cert.sqlDate">Aug. 2026</span>
+            <span class="entry-date" data-i18n="cert.sqlDate">Aug. 2026</span>
           </li>
           <li>
             <span>IT Specialist — Python (Pearson)</span>
-            <span class="mono-right">2025</span>
+            <span class="entry-date">2025</span>
           </li>
         </ul>
       </div>
     </section>
 
-    <!-- 05 / STACK & LANGUAGES -->
-    <section id="stack" class="section" aria-labelledby="heading-stack">
-      <h2 id="heading-stack" class="section-index" data-i18n="sec.stack">05 / Stack</h2>
+    <!-- Skills -->
+    <section id="skills" class="section" aria-labelledby="heading-skills">
+      <h2 id="heading-skills" class="section-heading" data-i18n="sec.skills">Skills</h2>
       <div class="section-content">
         <dl class="spec-table">
           <div class="spec-row">
