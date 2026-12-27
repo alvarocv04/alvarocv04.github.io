@@ -714,6 +714,11 @@ summary:focus-visible {
   color: var(--text-faint);
 }
 
+.entry-list strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
 /* Disclosure */
 .disclosure {
   margin-top: 0.7rem;
@@ -799,6 +804,12 @@ summary:focus-visible {
   font-size: 0.8875rem;
   line-height: 1.6;
   color: var(--text-muted);
+}
+
+.skill-group--full {
+  grid-column: 1 / -1;
+  padding-top: 1.15rem;
+  border-top: 1px solid var(--border);
 }
 
 /* Footer */
