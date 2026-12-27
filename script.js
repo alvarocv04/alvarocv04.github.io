@@ -8,10 +8,6 @@
     en: {
       "meta.title": "Álvaro Castro Valverde — Data Engineering, Statistics & Formal Verification",
       "skip": "Skip to content",
-      "nav.research": "Research",
-      "nav.experience": "Experience",
-      "nav.projects": "Projects",
-      "nav.education": "Education",
       "theme.toLight": "Light",
       "theme.toDark": "Dark",
       "hero.bio": "Final-year Statistics and Computer Engineering student at the University of Salamanca. Data engineering intern at PROSOL, AWS Student Builder Group leader, and independent Lean 4 contributor.",
@@ -21,22 +17,23 @@
       "hero.copied": "Copied",
       "sec.research": "Erdős problems",
       "status.partial": "Partial",
-      "notes.label": "Technical notes",
       "e872.title": "Erdős Problem",
-      "e872.desc": "Unconditional, zero-sorry Lean 4 disproof of Part (i) via an elementary multi-scale rough-fiber proof, independently rebuilt against DeepMind's Formal Conjectures.",
-      "e872.notes": "Establishes L(n) = o(n) through an elementary multi-scale rough-fiber decomposition without external axioms or sorry placeholders. Compiles cleanly against Mathlib and matches the Formal Conjectures specification independently rebuilt during review.",
+      "e872.desc": "Unconditional, zero-sorry Lean 4 disproof of Part (i) via an elementary multi-scale rough-fiber proof, independently rebuilt (8,930 jobs) against DeepMind's Formal Conjectures.",
       "e197.title": "Erdős Problem",
       "e197.desc": "Formalized structural obstructions ruling out ratio > 4 geometric and super-exponential, Beatty, and Thue–Morse partitions for 3-permutable sets.",
-      "e197.notes": "Covers multiple candidate partition families (geometric and super-exponential sequences with growth ratio > 4, Beatty sequences, and Thue–Morse partitions) alongside formalized DEGS (1977) background results.",
       "e1093.title": "Erdős Problem",
-      "e1093.desc": "Exhaustive deficiency classification up to k ≤ 200 using multi-threaded C++/GMP, paired with Lean 4 verification and Python heuristic analysis.",
-      "e1093.notes": "Combines arbitrary-precision computation in parallel C++ and GMP to classify deficiency cases exhaustively up to k ≤ 200, Lean 4 scripts verifying core properties, and Python heuristic analysis.",
+      "e1093.desc": "Exhaustive deficiency classification up to k ≤ 200 using multi-threaded C++/GMP, Lean 4 verification, and Python heuristic analysis.",
       "link.githubRepo": "Source on GitHub ↗",
       "link.review": "Review on erdosproblemaday.com ↗",
+      "link.reviewShort": "Review ↗",
       "sec.experience": "Experience",
       "prosol.dates": "Sept. 2026 – Present",
       "prosol.role": "Data Engineering & Analytics Intern",
       "prosol.loc": "Venta de Baños, Palencia, Spain",
+      "pipe.s1Title": "Sources",
+      "pipe.s2Title": "Fabric Lakehouse",
+      "pipe.s2Detail": "Bronze, Silver, Gold",
+      "pipe.s3Title": "Analytics",
       "prosol.b1": "Architected an end-to-end Medallion architecture in Microsoft Fabric (Lakehouse), building multi-source ingestion pipelines and Dataflow Gen2 flows to normalize and join coffee production datasets (roasting, grinding, functionality testing) via Python Notebooks into a unified full-traceability data product.",
       "prosol.b2": "Improved shop-floor data quality with a Power Apps application connected to a master SQL database for real-time order-number validation and auto-fill — eliminating manual re-entry errors — streaming validated records via Dataverse into Fabric for functionality predictive modeling.",
       "prosol.b3": "Designed and deployed Power BI reports and executive dashboards over Gold-layer Lakehouse tables to track full-batch traceability, quality KPIs, production costs, energy performance, and line efficiency (OEE).",
@@ -82,10 +79,6 @@
     es: {
       "meta.title": "Álvaro Castro Valverde — Ingeniería de Datos, Estadística y Verificación Formal",
       "skip": "Saltar al contenido",
-      "nav.research": "Investigación",
-      "nav.experience": "Experiencia",
-      "nav.projects": "Proyectos",
-      "nav.education": "Educación",
       "theme.toLight": "Claro",
       "theme.toDark": "Oscuro",
       "hero.bio": "Estudiante de último curso de Estadística e Ingeniería Informática en la Universidad de Salamanca. En prácticas de ingeniería de datos en PROSOL, líder del AWS Student Builder Group y colaborador independiente en Lean 4.",
@@ -95,22 +88,23 @@
       "hero.copied": "Copiado",
       "sec.research": "Problemas de Erdős",
       "status.partial": "Parcial",
-      "notes.label": "Notas técnicas",
       "e872.title": "Problema de Erdős",
-      "e872.desc": "Refutación incondicional en Lean 4 (sin sorry) de la Parte (i) mediante una prueba elemental multifibra, recompilada de forma independiente frente a Formal Conjectures de DeepMind.",
-      "e872.notes": "Demuestra L(n) = o(n) mediante una descomposición elemental multifibra a múltiples escalas, sin axiomas externos ni sorry. Compila limpiamente con Mathlib y coincide con la especificación de Formal Conjectures recompilada en la revisión.",
+      "e872.desc": "Refutación incondicional en Lean 4 (sin sorry) de la Parte (i) mediante una prueba elemental multifibra, recompilada de forma independiente (8.930 jobs) frente a Formal Conjectures de DeepMind.",
       "e197.title": "Problema de Erdős",
       "e197.desc": "Obstrucciones estructurales formalizadas en Lean 4 que descartan particiones geométricas/superexponenciales con razón > 4, Beatty y Thue–Morse para conjuntos 3-permutables.",
-      "e197.notes": "Cubre varias familias candidatas de particiones (sucesiones geométricas y superexponenciales con razón > 4, sucesiones de Beatty y particiones de Thue–Morse), junto con resultados clásicos de DEGS (1977).",
       "e1093.title": "Problema de Erdős",
-      "e1093.desc": "Clasificación exhaustiva de deficiencia hasta k ≤ 200 en C++/GMP multihilo, combinada con verificación en Lean 4 y análisis heurístico en Python.",
-      "e1093.notes": "Combina cálculo de precisión arbitraria en paralelo con C++ y GMP para clasificar exhaustivamente los casos de deficiencia hasta k ≤ 200, scripts de Lean 4 que verifican las propiedades clave y análisis heurístico en Python.",
+      "e1093.desc": "Clasificación exhaustiva de deficiencia hasta k ≤ 200 en C++/GMP multihilo, verificación en Lean 4 y análisis heurístico en Python.",
       "link.githubRepo": "Código en GitHub ↗",
       "link.review": "Revisión en erdosproblemaday.com ↗",
+      "link.reviewShort": "Revisión ↗",
       "sec.experience": "Experiencia",
       "prosol.dates": "Sept. 2026 – Actualidad",
       "prosol.role": "Data Engineering & Analytics Intern",
       "prosol.loc": "Venta de Baños, Palencia, España",
+      "pipe.s1Title": "Fuentes",
+      "pipe.s2Title": "Fabric Lakehouse",
+      "pipe.s2Detail": "Bronze, Silver, Gold",
+      "pipe.s3Title": "Analítica",
       "prosol.b1": "Diseñé e implementé una arquitectura Medallion end-to-end en Microsoft Fabric (Lakehouse), creando pipelines multifuente y flujos en Dataflow Gen2 para normalizar y cruzar datos de fases del café (tostado, molido y pruebas de funcionalidad) con Notebooks de Python en una tabla de trazabilidad completa.",
       "prosol.b2": "Mejoré la calidad en la ingesta desarrollando una app en Power Apps conectada a una base de datos maestra en SQL que valida el número de orden y autocompleta datos existentes — evitando errores de reintroducción manual por operarios — e integrándolos vía Dataverse en Fabric para modelos predictivos de funcionalidad.",
       "prosol.b3": "Construí informes y cuadros de mando en Power BI sobre tablas Gold del Lakehouse para monitorizar trazabilidad completa, KPIs de calidad, costes de producción, rendimiento energético y eficiencia global (OEE).",
@@ -155,9 +149,8 @@
     }
   };
 
-  var btnEn = document.getElementById("lang-en");
-  var btnEs = document.getElementById("lang-es");
-  var themeToggle = document.getElementById("theme-toggle");
+  var langButtons = document.querySelectorAll("[data-lang-btn]");
+  var themeButtons = document.querySelectorAll("[data-theme-toggle]");
   var copyEmailBtn = document.getElementById("copy-email");
   var cvPrimary = document.getElementById("cv-primary");
   var cvAlt = document.getElementById("cv-alt");
@@ -208,16 +201,18 @@
     } catch (e) {}
   }
 
-  function updateThemeLabel() {
+  function updateThemeLabels() {
     var theme = root.getAttribute("data-theme") === "light" ? "light" : "dark";
     var dict = TRANSLATIONS[currentLang];
-    themeToggle.textContent = theme === "dark" ? dict["theme.toLight"] : dict["theme.toDark"];
-    themeToggle.setAttribute(
-      "aria-label",
-      currentLang === "es"
-        ? (theme === "dark" ? "Cambiar a tema claro" : "Cambiar a tema oscuro")
-        : (theme === "dark" ? "Switch to light theme" : "Switch to dark theme")
-    );
+    var text = theme === "dark" ? dict["theme.toLight"] : dict["theme.toDark"];
+    var aria = currentLang === "es"
+      ? (theme === "dark" ? "Cambiar a tema claro" : "Cambiar a tema oscuro")
+      : (theme === "dark" ? "Switch to light theme" : "Switch to dark theme");
+
+    for (var i = 0; i < themeButtons.length; i++) {
+      themeButtons[i].textContent = text;
+      themeButtons[i].setAttribute("aria-label", aria);
+    }
   }
 
   function applyLang(lang, syncUrl) {
@@ -242,35 +237,36 @@
       copyEmailBtn.textContent = dict["hero.copied"];
     }
 
-    btnEn.setAttribute("aria-pressed", currentLang === "en" ? "true" : "false");
-    btnEs.setAttribute("aria-pressed", currentLang === "es" ? "true" : "false");
-    updateThemeLabel();
+    for (var j = 0; j < langButtons.length; j++) {
+      var btnLang = langButtons[j].getAttribute("data-lang-btn");
+      langButtons[j].setAttribute("aria-pressed", btnLang === currentLang ? "true" : "false");
+    }
 
+    updateThemeLabels();
     if (syncUrl) updateUrlLang(currentLang);
   }
 
   function applyTheme(theme) {
-    var next = theme === "light" ? "light" : "dark";
-    root.setAttribute("data-theme", next);
-    updateThemeLabel();
+    root.setAttribute("data-theme", theme === "light" ? "light" : "dark");
+    updateThemeLabels();
   }
 
-  btnEn.addEventListener("click", function () {
-    safeSet("lang", "en");
-    applyLang("en", true);
-  });
+  for (var i = 0; i < langButtons.length; i++) {
+    langButtons[i].addEventListener("click", function () {
+      var lang = this.getAttribute("data-lang-btn");
+      safeSet("lang", lang);
+      applyLang(lang, true);
+    });
+  }
 
-  btnEs.addEventListener("click", function () {
-    safeSet("lang", "es");
-    applyLang("es", true);
-  });
-
-  themeToggle.addEventListener("click", function () {
-    var current = root.getAttribute("data-theme") === "light" ? "light" : "dark";
-    var next = current === "dark" ? "light" : "dark";
-    safeSet("theme", next);
-    applyTheme(next);
-  });
+  for (var j = 0; j < themeButtons.length; j++) {
+    themeButtons[j].addEventListener("click", function () {
+      var current = root.getAttribute("data-theme") === "light" ? "light" : "dark";
+      var next = current === "dark" ? "light" : "dark";
+      safeSet("theme", next);
+      applyTheme(next);
+    });
+  }
 
   if (copyEmailBtn) {
     copyEmailBtn.addEventListener("click", function () {
@@ -295,27 +291,26 @@
     });
   }
 
-  var navLinks = document.querySelectorAll(".site-nav a[href^='#']");
+  var navLinks = document.querySelectorAll(".side-nav a[href^='#']");
   if ("IntersectionObserver" in window && navLinks.length) {
     var sectionMap = {};
-    for (var i = 0; i < navLinks.length; i++) {
-      var id = navLinks[i].getAttribute("href").slice(1);
-      sectionMap[id] = navLinks[i];
+    for (var k = 0; k < navLinks.length; k++) {
+      sectionMap[navLinks[k].getAttribute("href").slice(1)] = navLinks[k];
     }
 
     var observer = new IntersectionObserver(function (entries) {
-      for (var j = 0; j < entries.length; j++) {
-        if (entries[j].isIntersecting) {
-          var activeId = entries[j].target.id;
-          for (var k = 0; k < navLinks.length; k++) {
-            navLinks[k].classList.remove("is-active");
+      for (var m = 0; m < entries.length; m++) {
+        if (entries[m].isIntersecting) {
+          var activeId = entries[m].target.id;
+          for (var n = 0; n < navLinks.length; n++) {
+            navLinks[n].classList.remove("is-active");
           }
           if (sectionMap[activeId]) {
             sectionMap[activeId].classList.add("is-active");
           }
         }
       }
-    }, { rootMargin: "-25% 0px -65% 0px" });
+    }, { rootMargin: "-15% 0px -70% 0px" });
 
     Object.keys(sectionMap).forEach(function (id) {
       var el = document.getElementById(id);
